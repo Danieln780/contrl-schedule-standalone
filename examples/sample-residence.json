@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "name": "Hillcrest Residence — Renovation",
+    "projectNumber": "26-014",
+    "client": "The Davenports",
+    "address": "1487 Hillcrest Dr, Los Angeles CA",
+    "architect": "PracticeLA Architects",
+    "principal": "D. Nay",
+    "contractDate": "2026-02-01",
+    "targetCompletion": "2027-06-20"
+  },
+  "items": [
+    { "id": 1, "type": "phase", "name": "Pre-Design / Programming", "startDate": "2026-02-01", "endDate": "2026-03-01", "parentId": null, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "1", "description": "", "isManualCritical": false },
+    { "id": 2, "type": "phase", "name": "Schematic Design", "startDate": "2026-03-01", "endDate": "2026-04-12", "parentId": null, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "2", "description": "", "isManualCritical": false },
+    { "id": 3, "type": "phase", "name": "Design Development", "startDate": "2026-04-12", "endDate": "2026-06-07", "parentId": null, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "3", "description": "", "isManualCritical": false },
+    { "id": 4, "type": "phase", "name": "Construction Documents", "startDate": "2026-06-07", "endDate": "2026-08-30", "parentId": null, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "4", "description": "", "isManualCritical": false },
+    { "id": 5, "type": "phase", "name": "Permitting", "startDate": "2026-08-30", "endDate": "2026-10-25", "parentId": null, "sortOrder": 4, "status": "in_progress", "progress": 0, "wbsCode": "5", "description": "", "isManualCritical": false },
+    { "id": 6, "type": "phase", "name": "Bidding / Negotiation", "startDate": "2026-10-25", "endDate": "2026-11-22", "parentId": null, "sortOrder": 5, "status": "in_progress", "progress": 0, "wbsCode": "6", "description": "", "isManualCritical": false },
+    { "id": 7, "type": "phase", "name": "Construction Administration", "startDate": "2026-11-22", "endDate": "2027-05-23", "parentId": null, "sortOrder": 6, "status": "in_progress", "progress": 0, "wbsCode": "7", "description": "", "isManualCritical": false },
+    { "id": 8, "type": "phase", "name": "Closeout", "startDate": "2027-05-23", "endDate": "2027-06-20", "parentId": null, "sortOrder": 7, "status": "in_progress", "progress": 0, "wbsCode": "8", "description": "", "isManualCritical": false },
+
+    { "id": 10, "type": "subtask", "name": "Site survey & existing conditions", "startDate": "2026-02-01", "endDate": "2026-02-10", "parentId": 1, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "1.1", "description": "", "isManualCritical": false },
+    { "id": 11, "type": "subtask", "name": "Owner programming workshop", "startDate": "2026-02-09", "endDate": "2026-02-15", "parentId": 1, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "1.2", "description": "", "isManualCritical": false },
+    { "id": 12, "type": "subtask", "name": "Zoning & code review", "startDate": "2026-02-15", "endDate": "2026-02-23", "parentId": 1, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "1.3", "description": "", "isManualCritical": false },
+    { "id": 13, "type": "subtask", "name": "Project brief & fee proposal", "startDate": "2026-02-23", "endDate": "2026-03-01", "parentId": 1, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "1.4", "description": "", "isManualCritical": false },
+
+    { "id": 20, "type": "subtask", "name": "Concept massing studies", "startDate": "2026-03-01", "endDate": "2026-03-12", "parentId": 2, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "2.1", "description": "", "isManualCritical": false },
+    { "id": 21, "type": "subtask", "name": "Floor plans & elevations", "startDate": "2026-03-12", "endDate": "2026-03-26", "parentId": 2, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "2.2", "description": "", "isManualCritical": false },
+    { "id": 22, "type": "subtask", "name": "Material & finish palette", "startDate": "2026-03-22", "endDate": "2026-04-01", "parentId": 2, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "2.3", "description": "", "isManualCritical": false },
+    { "id": 23, "type": "subtask", "name": "Owner SD review & sign-off", "startDate": "2026-04-01", "endDate": "2026-04-12", "parentId": 2, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "2.4", "description": "", "isManualCritical": false },
+
+    { "id": 30, "type": "subtask", "name": "Structural & MEP coordination", "startDate": "2026-04-12", "endDate": "2026-05-03", "parentId": 3, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "3.1", "description": "", "isManualCritical": false },
+    { "id": 31, "type": "subtask", "name": "Refined plans & sections", "startDate": "2026-04-19", "endDate": "2026-05-17", "parentId": 3, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "3.2", "description": "", "isManualCritical": false },
+    { "id": 32, "type": "subtask", "name": "Outline specifications", "startDate": "2026-05-10", "endDate": "2026-05-31", "parentId": 3, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "3.3", "description": "", "isManualCritical": false },
+    { "id": 33, "type": "subtask", "name": "Owner DD review & sign-off", "startDate": "2026-05-31", "endDate": "2026-06-07", "parentId": 3, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "3.4", "description": "", "isManualCritical": false },
+
+    { "id": 40, "type": "subtask", "name": "50% CD set", "startDate": "2026-06-07", "endDate": "2026-07-05", "parentId": 4, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "4.1", "description": "", "isManualCritical": false },
+    { "id": 41, "type": "subtask", "name": "Detail development", "startDate": "2026-07-05", "endDate": "2026-08-02", "parentId": 4, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "4.2", "description": "", "isManualCritical": false },
+    { "id": 42, "type": "subtask", "name": "Final specifications", "startDate": "2026-07-26", "endDate": "2026-08-23", "parentId": 4, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "4.3", "description": "", "isManualCritical": false },
+    { "id": 43, "type": "subtask", "name": "QC review & sign-off", "startDate": "2026-08-23", "endDate": "2026-08-30", "parentId": 4, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "4.4", "description": "", "isManualCritical": false },
+
+    { "id": 50, "type": "subtask", "name": "Permit submittal package", "startDate": "2026-08-30", "endDate": "2026-09-06", "parentId": 5, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "5.1", "description": "", "isManualCritical": false },
+    { "id": 51, "type": "subtask", "name": "Plan check round 1", "startDate": "2026-09-06", "endDate": "2026-09-27", "parentId": 5, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "5.2", "description": "", "isManualCritical": false },
+    { "id": 52, "type": "subtask", "name": "Corrections & resubmittal", "startDate": "2026-09-27", "endDate": "2026-10-18", "parentId": 5, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "5.3", "description": "", "isManualCritical": false },
+    { "id": 53, "type": "subtask", "name": "Permit issuance", "startDate": "2026-10-18", "endDate": "2026-10-25", "parentId": 5, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "5.4", "description": "", "isManualCritical": false },
+
+    { "id": 60, "type": "subtask", "name": "Bid documents to GCs", "startDate": "2026-10-25", "endDate": "2026-11-01", "parentId": 6, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "6.1", "description": "", "isManualCritical": false },
+    { "id": 61, "type": "subtask", "name": "Bid Q&A period", "startDate": "2026-11-01", "endDate": "2026-11-15", "parentId": 6, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "6.2", "description": "", "isManualCritical": false },
+    { "id": 62, "type": "subtask", "name": "Bid leveling & GC selection", "startDate": "2026-11-15", "endDate": "2026-11-22", "parentId": 6, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "6.3", "description": "", "isManualCritical": false },
+
+    { "id": 70, "type": "subtask", "name": "Demolition & abatement", "startDate": "2026-11-22", "endDate": "2026-12-20", "parentId": 7, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "7.1", "description": "", "isManualCritical": false },
+    { "id": 71, "type": "subtask", "name": "Foundation & framing", "startDate": "2026-12-20", "endDate": "2027-02-14", "parentId": 7, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "7.2", "description": "", "isManualCritical": false },
+    { "id": 72, "type": "subtask", "name": "MEP rough-in", "startDate": "2027-02-14", "endDate": "2027-03-21", "parentId": 7, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "7.3", "description": "", "isManualCritical": false },
+    { "id": 73, "type": "subtask", "name": "Finishes & millwork", "startDate": "2027-03-21", "endDate": "2027-05-02", "parentId": 7, "sortOrder": 3, "status": "in_progress", "progress": 0, "wbsCode": "7.4", "description": "", "isManualCritical": false },
+    { "id": 74, "type": "subtask", "name": "Punchlist & final inspection", "startDate": "2027-05-02", "endDate": "2027-05-23", "parentId": 7, "sortOrder": 4, "status": "in_progress", "progress": 0, "wbsCode": "7.5", "description": "", "isManualCritical": false },
+
+    { "id": 80, "type": "subtask", "name": "Owner walkthrough", "startDate": "2027-05-23", "endDate": "2027-05-30", "parentId": 8, "sortOrder": 0, "status": "in_progress", "progress": 0, "wbsCode": "8.1", "description": "", "isManualCritical": false },
+    { "id": 81, "type": "subtask", "name": "Closeout documents & warranties", "startDate": "2027-05-30", "endDate": "2027-06-13", "parentId": 8, "sortOrder": 1, "status": "in_progress", "progress": 0, "wbsCode": "8.2", "description": "", "isManualCritical": false },
+    { "id": 82, "type": "subtask", "name": "Final occupancy", "startDate": "2027-06-13", "endDate": "2027-06-20", "parentId": 8, "sortOrder": 2, "status": "in_progress", "progress": 0, "wbsCode": "8.3", "description": "", "isManualCritical": false },
+
+    { "id": 90, "type": "milestone", "name": "SD Submittal", "startDate": "2026-04-12", "endDate": "2026-04-12", "parentId": null, "sortOrder": 8, "status": "in_progress", "progress": 0, "wbsCode": "M1", "description": "", "isManualCritical": false },
+    { "id": 91, "type": "milestone", "name": "DD Submittal", "startDate": "2026-06-07", "endDate": "2026-06-07", "parentId": null, "sortOrder": 9, "status": "in_progress", "progress": 0, "wbsCode": "M2", "description": "", "isManualCritical": false },
+    { "id": 92, "type": "milestone", "name": "100% CD / Permit Set", "startDate": "2026-08-30", "endDate": "2026-08-30", "parentId": null, "sortOrder": 10, "status": "in_progress", "progress": 0, "wbsCode": "M3", "description": "", "isManualCritical": false },
+    { "id": 93, "type": "milestone", "name": "Substantial Completion", "startDate": "2027-05-23", "endDate": "2027-05-23", "parentId": null, "sortOrder": 11, "status": "in_progress", "progress": 0, "wbsCode": "M4", "description": "", "isManualCritical": false }
+  ],
+  "dependencies": [
+    { "id": 1, "fromItemId": 23, "toItemId": 30, "type": "FS", "lagDays": 0 },
+    { "id": 2, "fromItemId": 33, "toItemId": 40, "type": "FS", "lagDays": 0 },
+    { "id": 3, "fromItemId": 43, "toItemId": 50, "type": "FS", "lagDays": 0 },
+    { "id": 4, "fromItemId": 53, "toItemId": 60, "type": "FS", "lagDays": 0 }
+  ],
+  "baselines": [
+    {
+      "id": 1,
+      "name": "Original Schedule",
+      "createdAt": "2026-02-01T00:00:00.000Z",
+      "isLocked": true,
+      "items": [
+        { "ganttItemId": 1, "startDate": "2026-02-01", "endDate": "2026-03-01", "progress": 0 },
+        { "ganttItemId": 2, "startDate": "2026-03-01", "endDate": "2026-04-12", "progress": 0 },
+        { "ganttItemId": 3, "startDate": "2026-04-12", "endDate": "2026-06-07", "progress": 0 },
+        { "ganttItemId": 4, "startDate": "2026-06-07", "endDate": "2026-08-30", "progress": 0 },
+        { "ganttItemId": 5, "startDate": "2026-08-30", "endDate": "2026-10-25", "progress": 0 },
+        { "ganttItemId": 6, "startDate": "2026-10-25", "endDate": "2026-11-22", "progress": 0 },
+        { "ganttItemId": 7, "startDate": "2026-11-22", "endDate": "2027-05-23", "progress": 0 },
+        { "ganttItemId": 8, "startDate": "2027-05-23", "endDate": "2027-06-20", "progress": 0 },
+        { "ganttItemId": 10, "startDate": "2026-02-01", "endDate": "2026-02-10", "progress": 0 },
+        { "ganttItemId": 11, "startDate": "2026-02-09", "endDate": "2026-02-15", "progress": 0 },
+        { "ganttItemId": 12, "startDate": "2026-02-15", "endDate": "2026-02-23", "progress": 0 },
+        { "ganttItemId": 13, "startDate": "2026-02-23", "endDate": "2026-03-01", "progress": 0 },
+        { "ganttItemId": 20, "startDate": "2026-03-01", "endDate": "2026-03-12", "progress": 0 },
+        { "ganttItemId": 21, "startDate": "2026-03-12", "endDate": "2026-03-26", "progress": 0 },
+        { "ganttItemId": 22, "startDate": "2026-03-22", "endDate": "2026-04-01", "progress": 0 },
+        { "ganttItemId": 23, "startDate": "2026-04-01", "endDate": "2026-04-12", "progress": 0 },
+        { "ganttItemId": 30, "startDate": "2026-04-12", "endDate": "2026-05-03", "progress": 0 },
+        { "ganttItemId": 31, "startDate": "2026-04-19", "endDate": "2026-05-17", "progress": 0 },
+        { "ganttItemId": 32, "startDate": "2026-05-10", "endDate": "2026-05-31", "progress": 0 },
+        { "ganttItemId": 33, "startDate": "2026-05-31", "endDate": "2026-06-07", "progress": 0 },
+        { "ganttItemId": 40, "startDate": "2026-06-07", "endDate": "2026-07-05", "progress": 0 },
+        { "ganttItemId": 41, "startDate": "2026-07-05", "endDate": "2026-08-02", "progress": 0 },
+        { "ganttItemId": 42, "startDate": "2026-07-26", "endDate": "2026-08-23", "progress": 0 },
+        { "ganttItemId": 43, "startDate": "2026-08-23", "endDate": "2026-08-30", "progress": 0 },
+        { "ganttItemId": 50, "startDate": "2026-08-30", "endDate": "2026-09-06", "progress": 0 },
+        { "ganttItemId": 51, "startDate": "2026-09-06", "endDate": "2026-09-27", "progress": 0 },
+        { "ganttItemId": 52, "startDate": "2026-09-27", "endDate": "2026-10-18", "progress": 0 },
+        { "ganttItemId": 53, "startDate": "2026-10-18", "endDate": "2026-10-25", "progress": 0 },
+        { "ganttItemId": 60, "startDate": "2026-10-25", "endDate": "2026-11-01", "progress": 0 },
+        { "ganttItemId": 61, "startDate": "2026-11-01", "endDate": "2026-11-15", "progress": 0 },
+        { "ganttItemId": 62, "startDate": "2026-11-15", "endDate": "2026-11-22", "progress": 0 },
+        { "ganttItemId": 70, "startDate": "2026-11-22", "endDate": "2026-12-20", "progress": 0 },
+        { "ganttItemId": 71, "startDate": "2026-12-20", "endDate": "2027-02-14", "progress": 0 },
+        { "ganttItemId": 72, "startDate": "2027-02-14", "endDate": "2027-03-21", "progress": 0 },
+        { "ganttItemId": 73, "startDate": "2027-03-21", "endDate": "2027-05-02", "progress": 0 },
+        { "ganttItemId": 74, "startDate": "2027-05-02", "endDate": "2027-05-23", "progress": 0 },
+        { "ganttItemId": 80, "startDate": "2027-05-23", "endDate": "2027-05-30", "progress": 0 },
+        { "ganttItemId": 81, "startDate": "2027-05-30", "endDate": "2027-06-13", "progress": 0 },
+        { "ganttItemId": 82, "startDate": "2027-06-13", "endDate": "2027-06-20", "progress": 0 },
+        { "ganttItemId": 90, "startDate": "2026-04-12", "endDate": "2026-04-12", "progress": 0 },
+        { "ganttItemId": 91, "startDate": "2026-06-07", "endDate": "2026-06-07", "progress": 0 },
+        { "ganttItemId": 92, "startDate": "2026-08-30", "endDate": "2026-08-30", "progress": 0 },
+        { "ganttItemId": 93, "startDate": "2027-05-23", "endDate": "2027-05-23", "progress": 0 }
+      ]
+    }
+  ],
+  "settings": {
+    "columnVisibility": {},
+    "viewMode": "master"
+  }
+}
